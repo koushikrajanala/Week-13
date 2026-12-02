@@ -1,9 +1,12 @@
 <?php
+$host = "localhost";
+$user = "root";
+$pass = "";
+$db   = "webtech";
 
-$conn = mysqli_connect("localhost", "root", "", "student_db");
+$conn = mysqli_connect($host, $user, $pass, $db);
 
 if (!$conn) {
-    die("Database connection failed: " . mysqli_connect_error());
+    die("Connection failed: " . mysqli_connect_error());
 }
-
 ?>
